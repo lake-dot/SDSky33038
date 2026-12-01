@@ -1,6 +1,6 @@
 ══════════════════════════════════════════════════════════════════════
 SKY — RIEPILOGO GIORNATA
-Giornata: 2026-11-30 (UTC) — estrazione 2026-12-01 20:44 UT
+Giornata: 2026-11-30 (UTC) — estrazione 2026-12-01 22:58 UT
 Fonte: INTERMAGNET GIN — cadenza 1 minuto — attesi 1440 record/stazione
 ══════════════════════════════════════════════════════════════════════
 

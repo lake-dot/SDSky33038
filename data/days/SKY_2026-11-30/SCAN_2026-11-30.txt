@@ -254,8 +254,8 @@ Report automatico: solo numeri e segnalazioni, nessuna attribuzione di causa.
   Z medio: WIC44297.9 LON42847.6 THY43869.6 CLF43327.1 BFO43853.4 NGK46157.7 BEL47156.8 IZN40890.9 DUR39921.4 ABK52499.1 KAK36029.2 FRD45040.0 OTT49957.4 BRD53737.4
 
 ══ 7. VENTO SOLARE (NOAA, sorgente attiva, propagato a Terra) ══
-  sorgente SOLAR1, distanza 1.40 Mkm, velocità 390 km/s, ritardo tipico 60 min
-  copertura L1 → Terra: 05:10 del 29/11 in poi
+  sorgente SOLAR1, distanza 1.40 Mkm, velocità 388 km/s, ritardo tipico 60 min
+  copertura L1 → Terra: 05:11 del 29/11 in poi
   Discontinuità a L1 (arrivo stimato a Terra): 01:36[svolta Bz →sud] 02:34[P+22%] 02:40[Bt-2.7] 03:23[svolta Bz →sud] 08:36[svolta Bz →nord] 23:11[P+32%] 23:36[P-24%]
   (pressione su → X su atteso; pressione giù → X giù)
   7 variazioni a L1: il 13% della giornata sta entro 15 minuti da una di esse.
