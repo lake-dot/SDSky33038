@@ -1,6 +1,6 @@
 ══════════════════════════════════════════════════════════════════════
 SKY — RIEPILOGO GIORNATA
-Giornata: 2026-12-12 (UTC) — estrazione 2026-12-13 11:20 UT
+Giornata: 2026-12-12 (UTC) — estrazione 2026-12-13 19:22 UT
 Fonte: INTERMAGNET GIN — cadenza 1 minuto — attesi 1440 record/stazione
 ══════════════════════════════════════════════════════════════════════
 
@@ -150,17 +150,17 @@ FRD — Fredericksburg, USA
   F: 50004.6 … 50028.0  (Δ23.3)
 
 OTT — Ottawa, Canada
-  record 360/1440 (25%) — id ott/best-avail
-  X: 18334.7 … 18362.5  (Δ27.8)
-  Y: -4283.6 … -4199.0  (Δ84.6)
-  Z: 49931.1 … 49958.3  (Δ27.2)  mean=49951.7
+  record 1080/1440 (75%) — id ott/best-avail
+  X: 18330.2 … 18362.5  (Δ32.2)
+  Y: -4283.6 … -4193.4  (Δ90.2)
+  Z: 49931.1 … 49958.3  (Δ27.2)  mean=49951.1
   F: 53364.7 … 53392.0  (Δ27.3)
 
 BRD — Brandon, Canada
-  record 360/1440 (25%) — id brd/best-avail
-  X: 15442.1 … 15488.2  (Δ46.2)
-  Y: 1242.0 … 1288.8  (Δ46.7)
-  Z: 53653.6 … 53740.0  (Δ86.4)  mean=53724.6
+  record 1080/1440 (75%) — id brd/best-avail
+  X: 15441.9 … 15488.2  (Δ46.3)
+  Y: 1239.0 … 1288.8  (Δ49.7)
+  Z: 53653.6 … 53740.0  (Δ86.4)  mean=53726.3
   F: 55871.1 … 55946.9  (Δ75.7)
 
 In questa cartella: un TXT per stazione (1 min) + INCROCIO (timeline comune)

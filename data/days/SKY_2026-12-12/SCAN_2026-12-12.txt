@@ -127,10 +127,10 @@ Report automatico: solo numeri e segnalazioni, nessuna attribuzione di causa.
   04:58 X(6): parte prima IZN; est in anticipo di +1 min sull'ovest; inversione di Y a 15.7°E (sui 5 min: 10.7°E) | fuori EU (ΔX 40 min): ABK-2 KAK-6 FRD+13 OTT+3 BRD+35
   05:08 X(7): parte prima IZN; est in anticipo di +0 min sull'ovest; Y senza inversione (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK-1 KAK-4 FRD+17 OTT-5 BRD+41
   05:57 lento ΔX +15/40min: parte prima IZN; est in anticipo di +0 min sull'ovest; Y senza inversione (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK-5 KAK+6 FRD-10 OTT+9 BRD-15
-  06:07 Y(6): parte prima LON; est in anticipo di +0 min sull'ovest; Y senza inversione (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK+5 KAK+8 FRD-12 OTT+nan BRD+nan
-  06:47 Y(6): parte prima BEL; Y senza inversione (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK-16 KAK+6 FRD-1
-  07:30 X(5): parte prima NGK; est in anticipo di -37 min sull'ovest; inversione di Y a 26.2°E (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK-44 KAK-4 FRD+1
-  09:23 Y(5): parte prima LON; est in anticipo di -1 min sull'ovest; Y senza inversione (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK+5 KAK+4 FRD+0
+  06:07 Y(6): parte prima LON; est in anticipo di +0 min sull'ovest; Y senza inversione (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK+5 KAK+8 FRD-12 OTT+5 BRD-12
+  06:47 Y(6): parte prima BEL; Y senza inversione (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK-16 KAK+6 FRD-1 OTT-1 BRD-5
+  07:30 X(5): parte prima NGK; est in anticipo di -37 min sull'ovest; inversione di Y a 26.2°E (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK-44 KAK-4 FRD+1 OTT-1 BRD-2
+  09:23 Y(5): parte prima LON; est in anticipo di -1 min sull'ovest; Y senza inversione (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK+5 KAK+4 FRD+0 OTT+2 BRD-2
   19:21 X(5): parte prima IZN; est in anticipo di +6 min sull'ovest; Y senza inversione (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK+2 KAK+2 FRD-2
   19:37 Y(5): parte prima IZN; est in anticipo di +1 min sull'ovest; Y senza inversione (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK-21 KAK+1 FRD-0
   Inversioni di Y oggi: mediana 20.9°E (SD = 13.0°E) su 2 eventi
@@ -147,16 +147,16 @@ Report automatico: solo numeri e segnalazioni, nessuna attribuzione di causa.
   ABK: 1440/1440 minuti | F−|B| +0.35±0.07 | risoluzione ~0.1 nT
   KAK: 1440/1440 minuti | Z piatto 9 min fino alle 19:39 | F−|B| -1.01±0.05 | risoluzione ~0.01 nT
   FRD: 1440/1440 minuti | F−|B| -0.62±0.04 | risoluzione ~0.01 nT
-  OTT: 360/1440 minuti | buchi 06:00–23:59 | F−|B| +1.41±0.19 | risoluzione ~0.01 nT
-  BRD: 360/1440 minuti | buchi 06:00–23:59 | F−|B| +16.08±0.12 | risoluzione ~0.01 nT
+  OTT: 1080/1440 minuti | buchi 18:00–23:59 | F−|B| +1.41±0.17 | risoluzione ~0.01 nT
+  BRD: 1080/1440 minuti | buchi 18:00–23:59 | F−|B| +16.05±0.13 | risoluzione ~0.01 nT
 
 ══ 2. SALTI SU SINGOLA STAZIONE (1 min, con controllo su F) ══
   (F segue = variazione reale vicino al sensore; F fermo = strumentale; F derivato = test non valido)
   BEL: 11:29 Z+2.5 F+1.5✓ 20:30 Z+2.5 F+1.5✓
 
 ══ 3. EVENTI SINCRONI (≥5 stazioni EU: WIC, LON, THY, BFO, NGK, BEL, IZN) ══
-  X al minuto: 04:58(6) max BEL-2.2 |fuori EU: ABK+4.1 KAK-0.5 FRD+3.4 OTT+3.4 BRD+8.0 ; 05:08–05:09(7) max BEL-2.7 |fuori EU: ABK+10.8 KAK+0.8 FRD-1.3 OTT-2.2 BRD-3.9 ; 06:49(6) max BEL+2.6 |fuori EU: ABK+23.7 KAK+1.0 FRD+0.6 ⟵ L1 P+24% (arrivo 06:37) ; 07:30(5) max NGK-1.7 |fuori EU: ABK-10.9 KAK-0.4 FRD-0.5 ⟵ L1 P-31% (arrivo 07:30) ; 19:21(5) max BEL+1.6 |fuori EU: ABK+6.7 KAK+0.4 FRD-1.0
-  Y al minuto: 03:22–03:24(5) max NGK+1.4 |fuori EU: ABK+4.1 KAK-1.2 FRD+0.8 OTT+2.5 BRD+3.2 ; 05:12(7) max BEL+1.7 |fuori EU: ABK-2.2 KAK+2.2 FRD-2.9 OTT-3.9 BRD-7.3 ; 06:07(6) max NGK+1.8 |fuori EU: ABK-13.9 KAK+0.3 FRD-0.5 ⟵ L1 P+22% (arrivo 05:54) ; 06:47(6) max BEL-2.0 |fuori EU: ABK-13.3 KAK+0.3 FRD+0.5 ⟵ L1 P+24% (arrivo 06:37) ; 09:23(5) max NGK-1.4 |fuori EU: ABK+3.1 KAK-0.2 FRD+0.7 ⟵ L1 svolta Bz →sud (arrivo 09:13) ; 19:37–19:38(5) max NGK-1.6 |fuori EU: ABK-8.3 KAK+0.2 FRD+0.4
+  X al minuto: 04:58(6) max BEL-2.2 |fuori EU: ABK+4.1 KAK-0.5 FRD+3.4 OTT+3.4 BRD+8.0 ; 05:08–05:09(7) max BEL-2.7 |fuori EU: ABK+10.8 KAK+0.8 FRD-1.3 OTT-2.2 BRD-3.9 ; 06:49(6) max BEL+2.6 |fuori EU: ABK+23.7 KAK+1.0 FRD+0.6 OTT+1.6 BRD+0.6 ; 07:30(5) max NGK-1.7 |fuori EU: ABK-10.9 KAK-0.4 FRD-0.5 OTT+0.9 BRD-0.6 ⟵ L1 P-31% (arrivo 07:25) ; 19:21(5) max BEL+1.6 |fuori EU: ABK+6.7 KAK+0.4 FRD-1.0
+  Y al minuto: 03:22–03:24(5) max NGK+1.4 |fuori EU: ABK+4.1 KAK-1.2 FRD+0.8 OTT+2.5 BRD+3.2 ; 05:12(7) max BEL+1.7 |fuori EU: ABK-2.2 KAK+2.2 FRD-2.9 OTT-3.9 BRD-7.3 ; 06:07(6) max NGK+1.8 |fuori EU: ABK-13.9 KAK+0.3 FRD-0.5 OTT+0.9 BRD-1.6 ; 06:47(6) max BEL-2.0 |fuori EU: ABK-13.3 KAK+0.3 FRD+0.5 OTT-1.2 BRD+0.7 ; 09:23(5) max NGK-1.4 |fuori EU: ABK+3.1 KAK-0.2 FRD+0.7 OTT+1.0 BRD+1.3 ; 19:37–19:38(5) max NGK-1.6 |fuori EU: ABK-8.3 KAK+0.2 FRD+0.4
   X su 30 min (|Δ|>8.0): 00:41–00:48− 04:59–05:23− 05:39–05:58+ 08:48–08:48− 08:50–08:50− 08:57–08:58− 09:01–09:01− 19:29–19:38+
   Y su 30 min (|Δ|>8.0): 05:45–05:48− 19:17–19:33+ 19:54–20:05−
 
@@ -177,13 +177,13 @@ Report automatico: solo numeri e segnalazioni, nessuna attribuzione di causa.
     per stazione: WIC+4.2 LON+3.8 THY+4.1 BFO+3.5 NGK+5.2 BEL+6.6 IZN+3.9 ABK-35.4 KAK+0.6 FRD+4.1
 
 ══ 6. MEDIE GIORNALIERE ══
-  Z medio: WIC44300.2 LON42849.7 THY43871.5 BFO43856.0 NGK46160.3 BEL47159.1 IZN40893.5 ABK52501.7 KAK36029.3 FRD45034.3 OTT49951.7 BRD53724.6
+  Z medio: WIC44300.2 LON42849.7 THY43871.5 BFO43856.0 NGK46160.3 BEL47159.1 IZN40893.5 ABK52501.7 KAK36029.3 FRD45034.3 OTT49951.1 BRD53726.3
 
 ══ 7. VENTO SOLARE (NOAA, sorgente attiva, propagato a Terra) ══
-  sorgente SOLAR1, distanza 1.53 Mkm, velocità 398 km/s, ritardo tipico 64 min
+  sorgente SOLAR1, distanza 1.38 Mkm, velocità 388 km/s, ritardo tipico 59 min
   Bz < −5 nT per ≥20 min (ora L1): 11/12 13:35–14:08
-  copertura L1 → Terra: 05:13 del 11/12 in poi
-  Discontinuità a L1 (arrivo stimato a Terra): 00:22[svolta Bz →nord] 00:47[svolta Bz →sud] 01:01[svolta Bz →nord] 02:31[P+64%] 05:54[P+22%] 06:37[P+24%] 07:30[P-31%] 08:25[svolta Bz →nord] 08:40[svolta Bz →sud] 08:57[svolta Bz →nord] 09:13[svolta Bz →sud] 17:29[P-22%] 17:49[P+25%] 23:35[svolta Bz →nord]
+  copertura L1 → Terra: 05:08 del 11/12 in poi
+  Discontinuità a L1 (arrivo stimato a Terra): 00:16[svolta Bz →nord] 00:41[svolta Bz →sud] 00:55[svolta Bz →nord] 02:25[P+64%] 05:48[P+22%] 06:31[P+24%] 07:25[P-31%] 08:19[svolta Bz →nord] 08:34[svolta Bz →sud] 08:51[svolta Bz →nord] 09:07[svolta Bz →sud] 17:22[P-22%] 17:42[P+25%] 23:28[svolta Bz →nord]
   (pressione su → X su atteso; pressione giù → X giù)
   14 variazioni a L1: il 24% della giornata sta entro 15 minuti da una di esse.
 
@@ -346,7 +346,7 @@ Report automatico: solo numeri e segnalazioni, nessuna attribuzione di causa.
   Antielio (ANT, ex Piscidi): correlazione media -0.01 su 17 ore (radiante sopra l'orizzonte in 17 ore); ore con correlazione > 0.5: 0
 
 ══ 12. EVENTI "ORFANI" (sincroni, senza discontinuità a L1 entro 15 min) ══
-  04:58X(6) BEL-2.1 05:08X(7) BEL-2.7 19:21X(5) BEL+1.6 03:22Y(5) NGK+1.4 05:12Y(7) BEL+1.7 19:37Y(5) NGK-1.6
+  04:58X(6) BEL-2.1 05:08X(7) BEL-2.7 06:49X(6) BEL+2.6 19:21X(5) BEL+1.6 03:22Y(5) NGK+1.4 05:12Y(7) BEL+1.7 06:07Y(6) NGK+1.8 06:47Y(6) BEL-2.0 09:23Y(5) NGK-1.4 19:37Y(5) NGK-1.6
   (se i file NOAA mancano o non coprono l'orario, tutti risultano orfani: controllare la sezione 7)
 
 ══ 13. RICORRENZE CON I GIORNI PRECEDENTI (SKY_EVENTI.csv, tolleranza ±3 min) ══
@@ -375,11 +375,14 @@ Report automatico: solo numeri e segnalazioni, nessuna attribuzione di causa.
   culminazione December sigma-Virginids: 2 coincidenze (attese per caso ≈2.4): 09:23Y↔12-03 09:25 (+144 min) 09:23Y↔12-03 09:28 (+144 min)
   culminazione alpha-Hydrids: 2 coincidenze (attese per caso ≈2.4): 06:49X↔12-04 07:02 (+340 min) 06:49X↔12-09 06:56 (+340 min)
   culminazione alpha-Canis Majorids: 1 coincidenze (attese per caso ≈2.4): 09:23Y↔12-03 09:28 (+494 min)
+  culminazione Southern delta-Cancrids: 0 coincidenze (attese per caso ≈0.0)
+  culminazione January Leonids: 0 coincidenze (attese per caso ≈0.0)
   culminazione Quadrantids: 2 coincidenze (attese per caso ≈2.4): 09:23Y↔12-03 09:25 (+100 min) 09:23Y↔12-03 09:28 (+100 min)
   culminazione Leonids: 3 coincidenze (attese per caso ≈2.4): 06:49X↔12-04 07:02 (+107 min) 06:49X↔12-09 06:56 (+107 min) 06:47Y↔12-04 07:01 (+105 min)
   culminazione Andromedids: 5 coincidenze (attese per caso ≈2.4): 05:08X↔12-04 05:33 (+576 min) 06:49X↔12-09 06:56 (+677 min) 03:22Y↔12-02 03:56 (+470 min) 06:07Y↔12-10 06:15 (+635 min) 09:23Y↔12-03 09:55 (-609 min)
   culminazione omicron-Eridanids: 3 coincidenze (attese per caso ≈2.4): 06:49X↔12-04 07:02 (+486 min) 06:49X↔12-09 06:56 (+486 min) 06:47Y↔12-04 07:01 (+484 min)
   culminazione Northern Taurids: 2 coincidenze (attese per caso ≈2.4): 09:23Y↔12-03 09:25 (+606 min) 09:23Y↔12-03 09:28 (+606 min)
+  culminazione Northern delta-Cancrids: 0 coincidenze (attese per caso ≈0.0)
   culminazione eta-Corvids: 1 coincidenze (attese per caso ≈0.5): 06:07Y↔12-10 06:15 (+109 min)
   culminazione Southern Taurids: 1 coincidenze (attese per caso ≈2.4): 09:23Y↔12-03 09:28 (+624 min)
   culminazione Antielio (ANT, ex Piscidi): 0 coincidenze (attese per caso ≈0.3)
@@ -391,7 +394,7 @@ Report automatico: solo numeri e segnalazioni, nessuna attribuzione di causa.
   CME del giorno: 0
   Arrivo di flusso veloce (buco coronale) a Terra: no
   Flusso radio F10.7: 106 — macchie solari: 53
-  Percorsi degli eventi sincroni: diretto 6, attraverso il Sole 0, standard 5, non valutabile 0
+  Percorsi degli eventi sincroni: diretto 10, attraverso il Sole 0, standard 1, non valutabile 0
   "diretto" = nessuna variazione a L1 vicina; "attraverso il Sole" = variazione a L1 vicina + eruzione 1–4 giorni prima in giorno con nodo; "standard" = variazione a L1 vicina senza quel legame. Vicina non vuol dire causa: è un confronto, come i radianti.
 
 ══ 14. CONFRONTO CON I GIORNI PRECEDENTI (SKY_REGISTRO.csv) ══
