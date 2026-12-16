@@ -1,6 +1,6 @@
 ══════════════════════════════════════════════════════════════════════
 SKY — RIEPILOGO GIORNATA
-Giornata: 2026-12-15 (UTC) — estrazione 2026-12-16 00:38 UT
+Giornata: 2026-12-15 (UTC) — estrazione 2026-12-16 15:34 UT
 Fonte: INTERMAGNET GIN — cadenza 1 minuto — attesi 1440 record/stazione
 ══════════════════════════════════════════════════════════════════════
 
@@ -84,10 +84,10 @@ LON — Lonjsko Polje, Croatia (290km)
   F: non pubblicata
 
 THY — Tihany, Hungary (370km)
-  record 1080/1440 (75%) — id thy/best-avail
-  X: 21479.8 … 21530.5  (Δ50.7)
-  Y: 2025.7 … 2070.5  (Δ44.8)
-  Z: 43866.3 … 43879.7  (Δ13.3)  mean=43872.2
+  record 1440/1440 (100%) — id thy/best-avail
+  X: 21479.8 … 21531.4  (Δ51.5)
+  Y: 2025.7 … 2078.4  (Δ52.6)
+  Z: 43866.3 … 43879.7  (Δ13.3)  mean=43872.8
   F: non pubblicata
 
 CLF — Chambon-la-Forêt, France (~830km)
@@ -125,11 +125,11 @@ DUR — Duronia, Italia (~520km)
   NESSUN DATO DISPONIBILE per questa giornata
 
 ABK — Abisko, Svezia (aurorale ~68°N)
-  record 1080/1440 (75%) — id abk/best-avail
-  X: 11077.3 … 11338.3  (Δ261.0)
-  Y: 2127.5 … 2219.7  (Δ92.2)
-  Z: 52426.5 … 52579.7  (Δ153.2)  mean=52500.7
-  F: 53636.5 … 53810.2  (Δ173.7)
+  record 1440/1440 (100%) — id abk/best-avail
+  X: 10780.8 … 11338.3  (Δ557.5)
+  Y: 1996.9 … 2272.8  (Δ275.9)
+  Z: 52299.6 … 52579.7  (Δ280.1)  mean=52499.4
+  F: 53475.0 … 53810.2  (Δ335.2)
 
 TRO — Tromsø, Norvegia (aurorale ~70°N)
   NESSUN DATO DISPONIBILE per questa giornata
@@ -138,7 +138,7 @@ KAK — Kakioka, Giappone
   record 1440/1440 (100%) — id kak/best-avail
   X: 29817.7 … 29852.1  (Δ34.4)
   Y: -4213.1 … -4170.6  (Δ42.4)
-  Z: 36015.4 … 36042.8  (Δ27.4)  mean=36030.6
+  Z: 36015.4 … 36042.8  (Δ27.4)  mean=36030.7
   F: 46948.6 … 46983.1  (Δ34.5)
 
 FRD — Fredericksburg, USA
@@ -149,9 +149,17 @@ FRD — Fredericksburg, USA
   F: 50003.8 … 50021.2  (Δ17.4)
 
 OTT — Ottawa, Canada
-  NESSUN DATO DISPONIBILE per questa giornata
+  record 720/1440 (50%) — id ott/best-avail
+  X: 18330.1 … 18371.9  (Δ41.9)
+  Y: -4246.1 … -4173.8  (Δ72.2)
+  Z: 49929.5 … 49957.8  (Δ28.3)  mean=49945.9
+  F: 53363.9 … 53388.9  (Δ25.0)
 
 BRD — Brandon, Canada
-  NESSUN DATO DISPONIBILE per questa giornata
+  record 720/1440 (50%) — id brd/best-avail
+  X: 15416.3 … 15475.2  (Δ58.9)
+  Y: 1176.4 … 1308.5  (Δ132.0)
+  Z: 53657.5 … 53748.0  (Δ90.5)  mean=53715.0
+  F: 55862.7 … 55948.2  (Δ85.5)
 
 In questa cartella: un TXT per stazione (1 min) + INCROCIO (timeline comune)

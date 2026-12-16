@@ -2072,9 +2072,10 @@ day,t,evento,corpo,momento,g,scarto
 2026-12-15,07:01,X(7) BEL-2.9,☄ Southern chi-Orionids,tramonta,06:55,6.0
 2026-12-15,07:01,X(7) BEL-2.9,"☄ Antielio (ANT, ex Piscidi)",tramonta,06:51,10.0
 2026-12-15,10:10,Y(7) BEL-2.4,Nodo Nord,sorge,10:13,-3.0
-2026-12-15,10:23,minimo Y,Mercurio,culmina,10:23,0.0
-2026-12-15,10:23,minimo Y,Giove,tramonta,10:22,1.0
-2026-12-15,10:23,minimo Y,Nodo Nord,sorge,10:13,10.0
+2026-12-15,10:29,minimo Y,Luna,sorge,10:38,-9.0
+2026-12-15,10:29,minimo Y,Mercurio,culmina,10:23,6.0
+2026-12-15,10:29,minimo Y,Giove,tramonta,10:22,7.0
+2026-12-15,10:29,minimo Y,☄ January Leonids,tramonta,10:39,-10.0
 2026-12-15,14:45,Y(6) BEL+2.8,Mercurio,tramonta,14:40,5.0
 2026-12-15,14:45,Y(6) BEL+2.8,☄ eta-Hydrids,passaggio inferiore,14:44,1.0
 2026-12-15,14:45,Y(6) BEL+2.8,☄ January Leonids,passaggio inferiore,14:37,8.0
@@ -2095,9 +2096,12 @@ day,t,evento,corpo,momento,g,scarto
 2026-12-15,15:11,Y(6) BEL+3.3,"☄ Antielio (ANT, ex Piscidi)",sorge,15:17,-6.0
 2026-12-15,15:34,Y(6) BEL-2.6,Giove,passaggio inferiore,15:28,6.0
 2026-12-15,15:34,Y(6) BEL-2.6,☄ Southern Taurids,sorge,15:30,4.0
+2026-12-15,20:46,Y(5) BEL+3.1,☄ eta-Hydrids,sorge,20:39,7.0
 2026-12-15,21:04,massimo Y,Luna,tramonta,21:10,-6.0
 2026-12-15,21:04,massimo Y,☄ omega-Serpentids,passaggio inferiore,21:03,1.0
 2026-12-15,21:04,massimo Y,☄ sigma-Serpentids,passaggio inferiore,21:10,-6.0
-2026-12-15,21:20,X(6) BEL+8.5,Luna,tramonta,21:10,10.0
-2026-12-15,21:20,X(6) BEL+8.5,Marte,sorge,21:25,-5.0
-2026-12-15,21:20,X(6) BEL+8.5,☄ sigma-Serpentids,passaggio inferiore,21:10,10.0
+2026-12-15,21:19,X(7) BEL+8.5,Luna,tramonta,21:10,9.0
+2026-12-15,21:19,X(7) BEL+8.5,Marte,sorge,21:25,-6.0
+2026-12-15,21:19,X(7) BEL+8.5,☄ sigma-Serpentids,passaggio inferiore,21:10,9.0
+2026-12-15,21:40,Y(5) NGK+2.4,Urano,culmina,21:34,6.0
+2026-12-15,21:40,Y(5) NGK+2.4,☄ Comae Berenicids [variante 2009-mm λ264],sorge,21:46,-6.0
