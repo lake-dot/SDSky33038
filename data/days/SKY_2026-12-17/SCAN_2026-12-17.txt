@@ -1,0 +1,362 @@
+SKY SCAN — 2026-12-17 — stazioni: WIC, LON, THY, BFO, NGK, BEL, IZN, ABK, KAK, FRD, OTT, BRD
+Report automatico: solo numeri e segnalazioni, nessuna attribuzione di causa.
+
+══ 0c. SERIE RICORRENTI DAI DATI — entrata in scena, presenza, uscita (marker di passaggio) ══
+  11:01 X: 7 giorni dal 07/12, spostamento -3.0 min/g, ampiezze 6 6 5 5 7 6 5 (max 7 il 13/12) | cielo: nessun momento che la segua tutti i giorni
+  15:15 Y: 3 giorni dal 15/12, spostamento -2.5 min/g, ampiezze 6 4 5 (max 6 il 15/12) | cielo: nessun momento che la segua tutti i giorni
+  20:35 X: 4 giorni dal 11/12, spostamento +5.5 min/g, ampiezze 4 6 8 5 (max 8 il 15/12) | cielo: nessun momento che la segua tutti i giorni
+  21:05 X: 4 giorni dal 11/12, spostamento -2.5 min/g, ampiezze 5 6 5 4 (max 6 il 13/12) | cielo: nessun momento che la segua tutti i giorni
+  ✖ uscita di scena: serie delle 03:58 (4 giorni) — assente da 2 giorni consecutivi
+  ✖ uscita di scena: serie delle 07:49 (4 giorni) — assente da 2 giorni consecutivi
+
+══ 0d. RICORRENZE A PIÙ SCALE — puntuali (0c, ±4 min) e movimenti più larghi ══
+  ● scala media (±10 min): entrata 08/12, 4 giorni, spostamento +0.5 min/g | 08/12 00:33 (5×) → 10/12 00:16 (7×) → 12/12 00:28 (6×) → 17/12 00:21 (5×)
+  ● scala media (±10 min): entrata 09/12, 4 giorni, spostamento -5.0 min/g | 09/12 23:56 (8×) → 10/12 00:16 (7×) → 12/12 00:28 (6×) → 17/12 00:45 (5×)
+  ● scala media (±10 min): entrata 08/12, 6 giorni, spostamento -2.5 min/g | 08/12 10:42 (6×) → 09/12 10:37 (6×) → 10/12 10:53 (6×) → 13/12 10:51 (7×) → 15/12 10:53 (6×) → 17/12 11:01 (5×)
+  ● scala media (±10 min): entrata 08/12, 6 giorni, spostamento -2.0 min/g | 08/12 11:13 (6×) → 10/12 11:07 (8×) → 11/12 11:22 (6×) → 12/12 11:18 (6×) → 16/12 11:38 (5×) → 17/12 11:30 (5×)
+  ● scala media (±10 min): entrata 08/12, 4 giorni, spostamento +0.5 min/g | 08/12 12:27 (5×) → 09/12 12:25 (9×) → 16/12 12:29 (5×) → 17/12 12:22 (5×)
+  ● scala media (±10 min): entrata 08/12, 5 giorni, spostamento +1.5 min/g | 08/12 15:02 (6×) → 09/12 14:52 (5×) → 11/12 14:55 (5×) → 15/12 14:48 (5×) → 17/12 14:46 (5×)
+  ● scala media (±10 min): entrata 08/12, 6 giorni, spostamento -2.5 min/g | 08/12 15:02 (6×) → 09/12 14:52 (5×) → 11/12 14:55 (5×) → 15/12 15:10 (6×) → 16/12 15:07 (6×) → 17/12 15:15 (5×)
+  ● scala media (±10 min): entrata 08/12, 4 giorni, spostamento +5.0 min/g | 08/12 17:04 (5×) → 11/12 17:06 (6×) → 13/12 16:49 (6×) → 17/12 16:28 (6×)
+  ● scala media (±10 min): entrata 08/12, 4 giorni, spostamento -0.5 min/g | 08/12 17:04 (5×) → 11/12 17:06 (6×) → 13/12 17:17 (10×) → 17/12 17:10 (6×)
+  ● scala media (±10 min): entrata 10/12, 4 giorni, spostamento -3.5 min/g | 10/12 20:36 (6×) → 13/12 20:52 (5×) → 15/12 20:46 (8×) → 17/12 21:00 (5×)
+  ● scala media (±10 min): entrata 11/12, 4 giorni, spostamento +6.0 min/g | 11/12 22:04 (6×) → 12/12 22:05 (7×) → 15/12 21:35 (7×) → 17/12 21:25 (16×)
+  ● scala media (±10 min): entrata 11/12, 4 giorni, spostamento +2.0 min/g | 11/12 22:04 (6×) → 12/12 22:05 (7×) → 15/12 21:40 (5×) → 17/12 21:46 (5×)
+  ● scala media (±10 min): entrata 11/12, 3 giorni, spostamento -2.5 min/g | 11/12 22:04 (6×) → 12/12 22:07 (7×) → 17/12 22:19 (6×)
+  ⏸ in pausa oggi scala media (±10 min): entrata 09/12, 4 giorni, spostamento +5.5 min/g | 09/12 06:14 (7×) → 10/12 06:15 (5×) → 13/12 05:47 (7×) → 16/12 05:35 (6×)
+  ⏸ in pausa oggi scala media (±10 min): entrata 08/12, 6 giorni, spostamento -6.0 min/g | 08/12 10:42 (6×) → 09/12 10:55 (6×) → 10/12 11:00 (6×) → 11/12 11:09 (5×) → 12/12 11:18 (6×) → 16/12 11:38 (5×)
+  ● scala larga (±25 min): entrata 06/12, 5 giorni, spostamento +9.0 min/g | 06/12 22:39 (7×) → 07/12 22:59 (11×) → 11/12 22:35 (7×) → 15/12 21:35 (7×) → 17/12 21:25 (16×)
+  ✖ uscita (assente da 2 giorni) scala larga (±25 min): entrata 10/12, 4 giorni, spostamento -33.0 min/g | 10/12 04:16 (9×) → 12/12 05:08 (10×) → 13/12 05:45 (7×) → 15/12 07:01 (8×)
+  ⏸ in pausa oggi scala larga (±25 min): entrata 06/12, 5 giorni, spostamento -18.0 min/g | 06/12 22:39 (7×) → 07/12 22:59 (11×) → 09/12 23:56 (8×) → 10/12 00:16 (7×) → 16/12 01:48 (10×)
+  ⏸ in pausa oggi scala larga (±25 min): entrata 06/12, 5 giorni, spostamento -3.0 min/g | 06/12 22:39 (7×) → 07/12 22:59 (11×) → 11/12 22:35 (7×) → 13/12 23:05 (11×) → 16/12 23:07 (7×)
+  Fasce di mezz'ora più forti, giorno per giorno (ora UT e massimo):
+    12-11: 08:00 6×  21:30 9×  22:00 6×  22:30 7×
+    12-12: 03:00 7×  05:00 10×  14:30 6×  22:00 7×
+    12-13: 05:30 7×  10:30 7×  17:00 10×  23:00 11×
+    12-15: 07:00 8×  20:30 8×  21:00 24×  21:30 7×
+    12-16: 01:30 10×  02:00 7×  15:00 6×  23:00 10×
+    12-17: 00:00 6×  17:00 6×  21:00 16×  21:30 8×
+
+══ 0f. FIRMA DEGLI EVENTI (picco ≥ 5×) — nT/min per stazione, nord, segnale proprio del corridoio ══
+  ora UT (loc)        picco    WIC  LON  THY  BFO  NGK  BEL  IZN  ABK   nord     corridoio (proprio)
+  00:21–00:22 (02:21)    6.2×   1.1  1.4    –  1.3  1.7  1.3  1.0  9.9   fermo    ·   [max: NGK, LON]
+  00:45–00:45 (02:45)    5.1×   0.8  0.6    –  0.8  1.1  1.2  0.6  7.9   fermo    ·   [max: BEL, NGK]
+  11:01–11:01 (13:01)    5.3×   0.7  1.3  0.8  0.8  1.1  0.8  0.5  3.3   fermo    ·   [max: LON, NGK]
+  11:13–11:13 (13:13)    5.3×   0.8  0.8  1.0  0.8  0.9  1.6  1.0  3.0   fermo    ·   [max: BEL, THY]
+  11:30–11:32 (13:30)    5.1×   0.8  0.7  0.8  0.8  1.2  1.8  0.8  3.1   fermo    ·   [max: BEL, NGK]
+  12:22–12:22 (14:22)    5.2×   0.9  0.6  1.0  1.0  1.3  1.7  0.6  3.1   fermo    ·   [max: BEL, NGK]
+  13:41–13:42 (15:41)    5.2×   1.0  1.4  1.1  1.0  1.3  1.8  1.0  1.8   fermo    ·   [max: BEL, LON]
+  14:46–14:46 (16:46)    5.1×   1.1  1.0  1.2  1.1  1.3  1.5  0.5  5.6   fermo    ·   [max: BEL, NGK]
+  15:15–15:17 (17:15)    5.0×   1.3  1.1  1.2  1.3  1.7  2.4  0.9  2.9   fermo    LON X 10× 2.5nT; THY X 10× 2.2nT; WIC X 9× 1.9nT   [max: BEL, NGK]
+  16:28–16:28 (18:28)    5.5×   1.3  1.2  1.5  1.1  1.6  2.2  1.1  4.0   fermo    ·   [max: BEL, NGK]
+  16:44–16:49 (18:44)    5.0×   1.0  1.0  1.0  1.0  1.4  1.7  0.9  5.2   fermo    ·   [max: BEL, NGK]
+  17:10–17:16 (19:10)    6.5×   1.1  1.0  1.1  1.0  1.3  1.8  0.9  5.1   fermo    ·   [max: BEL, NGK]
+  21:00–21:06 (23:00)    5.4×   1.1  0.9  1.3  1.0  1.5  2.2  0.9 12.0   acceso   ·   [max: BEL, NGK]
+  21:25–21:34 (23:25)   16.4×   4.2  3.6  4.5  4.1  6.3  5.7  1.9 152.8   acceso   LON X 17× 7.3nT; THY X 18× 5.1nT; THY Y 14× 5.2nT; WIC X 20× 5.7nT; WIC Y 10× 3.1nT   [max: NGK, BEL]
+  22:02–22:05 (00:02)    6.0×   2.2  1.8  2.4  2.3  3.4  3.0  1.0 53.6   acceso   WIC Y 8× 2.8nT   [max: NGK, BEL]
+  22:19–22:19 (00:19)    5.5×   1.2  1.6  1.2  1.1  1.9  1.5  0.7 28.5   acceso   ·   [max: NGK, LON]
+  eventi della giornata: 27, di cui 16 con picco ≥ 5×. I valori sono nT/min (ampiezza reale), non rapporti.
+
+══ 0g. STOP DI STAZIONE — cosa c'è attorno (lo stop è un dato) ══
+  THY: 00:00–08:01 UT (02:00 loc), 482 min | 21 min dopo (6.2×)
+
+══ 0h. RICORRENZE AI MOMENTI DEL CIELO — ampiezza ogni giorno (±12 min; "·" = sotto 4×; "–" = giorno non in archivio) ══
+                                                      10/12 11/12 12/12 13/12 14/12 15/12 16/12 17/12   andamento
+  10:37 Marte tramonta                                 7.8×  5.2×  4.6×  6.6×   –    5.6×   ·     ·     assente da 2 giorni | oggi 0.3 nT/min
+  10:56 Southern Taurids [variante 2022-11 λ265] passa 7.8×   ·    4.6×  6.6×   –    5.6×   ·    5.3×   = stabile | oggi 0.8 nT/min
+  10:57 Southern Taurids passaggio inferiore / Antieli 7.8×  5.2×   ·    6.6×   –    5.6×   ·    5.3×   = stabile | oggi 0.8 nT/min
+  (righe scelte dai dati fra 158 momenti del cielo di oggi: presenti ≥5× in almeno 4 giorni su 8. Le serie senza un momento del cielo sono in 0c e 0d.)
+  evento diurno più forte (09–17 UT): ora             15:50 11:22 14:31 10:51   –   15:08 15:07 16:28
+                                      : ampiezza       8.1×  5.6×  6.2×  6.6×   –    5.9×  6.5×  5.5×
+
+══ 0i. STAZIONI CONTRO IL CORO — minuti in cui una stazione va al contrario di un'Europa concorde (≥1 nT/min da entrambe le parti) ══
+  minuti con Europa concorde oggi: 37
+  nessuna stazione contraria.
+
+══ 0. SINCRONISMI — eventi del giorno e momenti del cielo visti da SD (±10 min) ══
+  11:10 minimo Y: Sole culmina 11:05 (+5); ☄ Northern Taurids passaggio inferiore 11:16 (-6); ☄ Antielio (ANT, ex Piscidi) passaggio inferiore 11:05 (+5)
+  21:25 X(7) NGK+6.3: Marte sorge 21:20 (+5); Urano culmina 21:25 (+0)
+  21:26 Y(6) NGK+3.3: Marte sorge 21:20 (+6); Urano culmina 21:25 (+1)
+  21:30 Y(5) NGK+2.4: Marte sorge 21:20 (+10); Urano culmina 21:25 (+5)
+  21:54 massimo Y: ☄ Comae Berenicids [variante 2009-mm λ264] sorge 21:44 (+10)
+  22:02 Y(7) NGK-3.4: ☄ Leonids sorge 22:08 (-6)
+  (per confronto: in media cadono 2.2 momenti del cielo in una finestra di ±10 min)
+  RICORRENZE (ultimi 30 giorni: stesso corpo e momento, stesso scarto ±4 min — l'orario può slittare con il corpo):
+  ★ Sole culmina (scarto +5 min): 12-10 11:08, OGGI 11:10
+  ★ ☄ Northern Taurids passaggio inferiore (scarto -6 min): 12-08 11:13, OGGI 11:10
+  ★ ☄ Antielio (ANT, ex Piscidi) passaggio inferiore (scarto +5 min): 12-10 11:08, OGGI 11:10
+  ★ Marte sorge (scarto +5 min): 11-23 22:18, 12-05 21:50, 12-05 21:50, 12-05 21:57, 12-11 21:43, OGGI 21:25
+  ★ Urano culmina (scarto +0 min): 11-23 23:02, 11-27 22:48, 11-27 22:48, 12-05 22:16, 12-11 21:47, 12-11 21:51, OGGI 21:25
+  ★ Marte sorge (scarto +6 min): 11-23 22:18, 12-05 21:50, 12-05 21:50, 12-05 21:57, 12-11 21:43, OGGI 21:26
+  ★ Urano culmina (scarto +1 min): 11-23 23:02, 11-27 22:48, 11-27 22:48, 11-27 22:52, 12-05 22:16, 12-11 21:47, 12-11 21:51, OGGI 21:26
+  ★ Marte sorge (scarto +10 min): 11-23 22:18, 12-05 21:57, 12-11 21:43, OGGI 21:30
+  ★ Urano culmina (scarto +5 min): 11-27 22:48, 11-27 22:48, 11-27 22:52, 11-27 22:53, 11-27 22:53, 12-05 22:16, 12-11 21:51, 12-15 21:40, OGGI 21:30
+  ★ ☄ Comae Berenicids [variante 2009-mm λ264] sorge (scarto +10 min): 12-05 22:09, OGGI 21:54
+  ★ ☄ Leonids sorge (scarto -6 min): 11-22 21:50, 11-22 21:50, 11-22 21:53, 11-23 21:51, 11-23 21:55, 12-05 21:57, 12-06 22:00, OGGI 22:02
+
+══ 0b. ANATOMIA DEGLI EVENTI — ordine di partenza est/ovest, inversione di Y, estensione ══
+  16:39 lento ΔX -12/40min: parte prima BEL; est in anticipo di +0 min sull'ovest; Y senza inversione (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK+53 KAK+6 FRD-11
+  17:18 lento ΔX +13/40min: parte prima IZN; est in anticipo di +3 min sull'ovest; inversione di Y a 21.7°E (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK-50 KAK+5 FRD-2
+  21:25 X(7): parte prima BFO; est in anticipo di -2 min sull'ovest; Y senza inversione (sui 5 min: 23.6°E) | fuori EU (ΔX 40 min): ABK-101 KAK-0 FRD-1
+  21:39 lento ΔX +13/40min: parte prima BFO; est in anticipo di -2 min sull'ovest; Y senza inversione (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK-250 KAK-1 FRD-8
+  22:02 Y(7): parte prima BFO; est in anticipo di -1 min sull'ovest; Y senza inversione (sui 5 min: nessuna) | fuori EU (ΔX 40 min): ABK-230 KAK+2 FRD-7
+  22:18 lento ΔX -13/40min: parte prima THY; est in anticipo di -1 min sull'ovest; inversione di Y a 27.8°E (sui 5 min: 27.7°E) | fuori EU (ΔX 40 min): ABK+84 KAK+3 FRD-3
+  Inversioni di Y oggi: mediana 24.8°E (SD = 13.0°E) su 2 eventi
+  Inversioni di Y sui 5 minuti dell'evento: 2, di cui a 11–15°E (SD = 13.0°E): 0
+
+══ 1. INTEGRITÀ DEI DATI ══
+  WIC: 1440/1440 minuti | F−|B| -0.32±0.01 | risoluzione ~0.01 nT
+  LON: 1440/1440 minuti | risoluzione ~0.1 nT
+  THY: 957/1440 minuti | buchi 00:00–08:01 | risoluzione ~0.01 nT
+  BFO: 1440/1440 minuti | F−|B| +0.30±0.08 | risoluzione ~0.01 nT
+  NGK: 1440/1440 minuti | F−|B| +0.05±0.03 | risoluzione ~0.01 nT
+  BEL: 1440/1440 minuti | F−|B| +0.53±0.05 | risoluzione ~0.01 nT
+  IZN: 1440/1440 minuti | Z piatto 21 min fino alle 12:47 | F−|B| -0.00±0.04 ← F probabilmente CALCOLATO (scarto troppo perfetto) | risoluzione ~0.01 nT
+  ABK: 1440/1440 minuti | F−|B| +0.42±0.12 | risoluzione ~0.1 nT
+  KAK: 1440/1440 minuti | Z piatto 9 min fino alle 19:15 | F−|B| -0.95±0.04 | risoluzione ~0.01 nT
+  FRD: 1440/1440 minuti | F−|B| +0.10±0.12 | risoluzione ~0.01 nT
+  OTT: 360/1440 minuti | buchi 06:00–23:59 | F−|B| +1.54±0.12 | risoluzione ~0.01 nT
+  BRD: 360/1440 minuti | buchi 06:00–23:59 | F−|B| +16.36±0.11 | risoluzione ~0.01 nT
+
+══ 2. SALTI SU SINGOLA STAZIONE (1 min, con controllo su F) ══
+  (F segue = variazione reale vicino al sensore; F fermo = strumentale; F derivato = test non valido)
+  NGK: 21:25 Z-1.5 F+1.0✓
+  IZN: 21:24 X+1.6 (F derivato)
+
+══ 3. EVENTI SINCRONI (≥5 stazioni EU: WIC, LON, THY, BFO, NGK, BEL, IZN) ══
+  X al minuto: 21:25–21:34(7) max NGK+6.3 |fuori EU: ABK+152.8 KAK-0.4 FRD+1.1
+  Y al minuto: 21:26(6) max NGK+3.3 |fuori EU: ABK-71.3 KAK-0.3 FRD+0.4 ; 21:30–21:32(5) max NGK+2.4 |fuori EU: ABK-42.7 KAK-0.3 FRD+0.5 ; 22:02–22:07(7) max NGK-3.4 |fuori EU: ABK-51.4 KAK+0.4 FRD+0.7
+  X su 30 min (|Δ|>8.0): 14:27–14:29− 14:32–14:34− 16:34–16:48− 17:07–17:28+ 21:34–21:53+ 22:02–22:16−
+  Y su 30 min (|Δ|>8.0): 16:45–17:08+ 17:22–17:44− 21:12–21:19+ 21:33–22:00+ 22:10–22:29− 22:42–22:46+ 23:14–23:21− 23:25–23:47−
+
+══ 4. CURVA DIURNA ══
+  Ampiezza Y: WIC42 LON38 THY41 BFO44 NGK49 BEL47 IZN31
+  Min Y: IZN09:27 THY11:08 BEL11:10 LON11:20 WIC11:28 BFO11:55 NGK12:25
+  Max Y: BFO21:46 NGK21:49 WIC21:54 LON21:55 BEL21:55 THY21:56 IZN21:57
+  ⚠ massimo di Y fuori dal mattino: WIC, LON, THY, BFO, NGK, BEL, IZN
+  Gruppi (≥3 stazioni entro 2 min): nessuno
+  Min Z: IZN08:10 THY08:48 BEL09:03 WIC09:09 LON09:14 NGK09:24 BFO09:27
+  IZN minimo Z rispetto alla mediana: -1.0 h
+
+══ 5. NOTTE, OSCILLAZIONI, FASCIA 22 UT ══
+  Agitazione notte (std Y 00–03): WIC2.7 LON2.3 THYnan BFO3.1 NGK3.6 BEL3.0 IZN1.7
+  Potenza oscillazioni NGK per ora: 0.69 1.49 0.42 0.07 0.21 0.14 0.18 0.20 0.09 0.32 0.13 0.42 0.46 0.49 0.43 1.75 1.20 0.81 0.16 0.05 0.15 4.11 3.56 0.36
+  Ora più "vibrante": 21 UT (4.11)
+  Fascia 22 UT, picco X (criterio fisso): mediana EU -6.5 → segno −
+    per stazione: WIC-7.5 LON-5.7 THY-6.2 BFO-3.7 NGK-10.9 BEL-17.1 IZN-6.5 ABK-149.3 KAK+2.0 FRD+1.2
+
+══ 6. MEDIE GIORNALIERE ══
+  Z medio: WIC44299.3 LON42848.8 THY43870.8 BFO43854.3 NGK46158.8 BEL47158.3 IZN40891.9 ABK52488.8 KAK36031.3 FRD45028.7 OTT49951.3 BRD53729.3
+
+══ 7. VENTO SOLARE (NOAA, sorgente attiva, propagato a Terra) ══
+  sorgente SOLAR1, distanza 1.54 Mkm, velocità 366 km/s, ritardo tipico 70 min
+  copertura L1 → Terra: 04:23 del 16/12 in poi
+  Discontinuità a L1 (arrivo stimato a Terra): 02:53[P-33%] 04:06[svolta Bz →nord] 05:03[P-24%] 06:33[svolta Bz →sud] 06:54[svolta Bz →nord] 07:14[svolta Bz →nord] 08:02[P-28%] 10:45[svolta Bz →sud] 11:56[P-29%] 13:46[svolta Bz →sud] 14:54[P+39%] 16:33[svolta Bz →nord] 17:11[svolta Bz →sud] 17:35[svolta Bz →nord] 18:18[svolta Bz →sud] 19:47[P-24%] 22:40[svolta Bz →nord]
+  (pressione su → X su atteso; pressione giù → X giù)
+  17 variazioni a L1: il 34% della giornata sta entro 15 minuti da una di esse.
+
+══ 9. MOVIMENTI REGIONALI (2–4 stazioni insieme, contro il resto della rete) ══
+  Y: 21:29 BFO,NGK+
+
+══ 10. DIREZIONE APPARENTE DEGLI EVENTI SINCRONI (ritardi fra stazioni) ══
+  ritardo fisso per stazione rispetto a THY (mediana sugli eventi, s): WIC-1 LON-1 THY+0 BFO-4 NGK-5 BEL-1 IZN-22
+  (un ritardo fisso non è propagazione: orologio o convenzione del minuto — viene sottratto qui sotto)
+  21:25X: verso 323°, velocità apparente 87 km/s (escursione ritardi 21 s)
+  21:26Y: simultaneo entro ±5 s (dopo correzione)
+  21:30Y: simultaneo entro ±5 s (dopo correzione)
+  22:02Y: simultaneo entro ±4 s (dopo correzione)
+
+══ 11. GEOMETRIA DEGLI SCIAMI ATTIVI (altezza del radiante) ══
+  Southern Taurids [variante 2022-11 λ265] (AR 83.0°, Dec +14.9°) su SD: sorge 15:51, culmina 22:54 (59°), tramonta 06:01 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+54° 21:26:+54° 21:30:+54° 22:02:+57°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.4)
+  Comae Berenicids [variante 2009-mm λ264] (AR 175.3°, Dec +18.1°) su SD: sorge 21:44, culmina 05:06 (62°), tramonta 12:25 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:-3° 21:26:-3° 21:30:-2° 22:02:+3°
+    eventi con radiante sopra l'orizzonte: 1/4 (atteso per caso: 2.4)
+  December chi-Virginids (AR 193.0°, Dec -11.3°) su SD: sorge 01:06, culmina 06:16 (33°), tramonta 11:28 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:-37° 21:26:-37° 21:30:-36° 22:02:-31°
+    eventi con radiante sopra l'orizzonte: 0/4 (atteso per caso: 1.7)
+  Geminids (AR 116.7°, Dec +31.8°) su SD: sorge 16:29, culmina 01:12 (76°), tramonta 09:52 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+45° 21:26:+45° 21:30:+46° 22:02:+52°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.9)
+  eta-Hydrids (AR 139.7°, Dec +0.5°) su SD: sorge 20:39, culmina 02:44 (44°), tramonta 08:46 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+8° 21:26:+8° 21:30:+9° 22:02:+14°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.0)
+  Ursids (AR 205.6°, Dec +78.0°) su SD: sorge —, culmina 07:07 (58°), tramonta — UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+36° 21:26:+36° 21:30:+36° 22:02:+37°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 4.0)
+  Comae Berenicids (AR 159.0°, Dec +31.8°) su SD: sorge 19:18, culmina 04:01 (76°), tramonta 12:41 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+17° 21:26:+17° 21:30:+18° 22:02:+23°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.9)
+  December Monocerotids (AR 105.1°, Dec +7.2°) su SD: sorge 17:53, culmina 00:26 (51°), tramonta 06:56 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+36° 21:26:+36° 21:30:+36° 22:02:+41°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.2)
+  December rho-Virginids (AR 195.8°, Dec +11.8°) su SD: sorge 23:35, culmina 06:28 (56°), tramonta 13:17 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:-19° 21:26:-19° 21:30:-19° 22:02:-14°
+    eventi con radiante sopra l'orizzonte: 0/4 (atteso per caso: 2.3)
+  sigma-Hydrids (AR 132.9°, Dec -0.1°) su SD: sorge 20:15, culmina 02:17 (44°), tramonta 08:16 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+12° 21:26:+12° 21:30:+13° 22:02:+18°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.0)
+  omega-Serpentids (AR 234.7°, Dec -0.7°) su SD: sorge 03:07, culmina 09:03 (43°), tramonta 15:00 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:-44° 21:26:-44° 21:30:-44° 22:02:-43°
+    eventi con radiante sopra l'orizzonte: 0/4 (atteso per caso: 2.0)
+  December alpha-Draconids (AR 215.4°, Dec +56.2°) su SD: sorge —, culmina 07:46 (80°), tramonta — UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+15° 21:26:+15° 21:30:+15° 22:02:+16°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 4.0)
+  sigma-Serpentids (AR 236.1°, Dec -0.4°) su SD: sorge 03:12, culmina 09:08 (43°), tramonta 15:06 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:-44° 21:26:-44° 21:30:-44° 22:02:-43°
+    eventi con radiante sopra l'orizzonte: 0/4 (atteso per caso: 2.0)
+  December sigma-Virginids (AR 203.0°, Dec +5.4°) su SD: sorge 00:35, culmina 06:56 (49°), tramonta 13:18 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:-29° 21:26:-28° 21:30:-28° 22:02:-24°
+    eventi con radiante sopra l'orizzonte: 0/4 (atteso per caso: 2.1)
+  alpha-Hydrids (AR 114.4°, Dec -9.9°) su SD: sorge 19:42, culmina 01:03 (34°), tramonta 06:21 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+16° 21:26:+16° 21:30:+17° 22:02:+21°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 1.8)
+  psi-Ursae Majorids (AR 182.7°, Dec +35.6°) su SD: sorge 20:21, culmina 05:35 (79°), tramonta 14:47 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+7° 21:26:+7° 21:30:+8° 22:02:+12°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 3.1)
+  December phi-Cassiopeiids (AR 13.1°, Dec +71.4°) su SD: sorge —, culmina 18:15 (65°), tramonta — UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+56° 21:26:+56° 21:30:+56° 22:02:+54°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 4.0)
+  December kappa-Draconids (AR 201.8°, Dec +62.9°) su SD: sorge —, culmina 06:51 (73°), tramonta — UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+23° 21:26:+23° 21:30:+24° 22:02:+26°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 4.0)
+  Southern delta-Cancrids (AR 98.8°, Dec +19.3°) su SD: sorge 16:33, culmina 23:57 (63°), tramonta 07:26 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+49° 21:26:+49° 21:30:+50° 22:02:+54°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.5)
+  Southern chi-Orionids (AR 91.9°, Dec +18.5°) su SD: sorge 16:09, culmina 23:29 (62°), tramonta 06:54 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+52° 21:26:+52° 21:30:+53° 22:02:+57°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.5)
+  January Leonids (AR 136.4°, Dec +25.9°) su SD: sorge 18:27, culmina 02:31 (70°), tramonta 10:31 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+28° 21:26:+28° 21:30:+29° 22:02:+34°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.7)
+  Quadrantids (AR 214.2°, Dec +56.6°) su SD: sorge —, culmina 07:41 (80°), tramonta — UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+15° 21:26:+15° 21:30:+15° 22:02:+17°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 4.0)
+  November Orionids (AR 104.2°, Dec +14.9°) su SD: sorge 17:16, culmina 00:22 (59°), tramonta 07:25 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+42° 21:26:+42° 21:30:+43° 22:02:+48°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.4)
+  alpha-Canis Majorids (AR 114.9°, Dec -15.1°) su SD: sorge 20:07, culmina 01:05 (29°), tramonta 05:59 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+12° 21:26:+12° 21:30:+13° 22:02:+17°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 1.6)
+  Leonids (AR 172.6°, Dec +10.4°) su SD: sorge 22:08, culmina 04:55 (54°), tramonta 11:39 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:-7° 21:26:-7° 21:30:-6° 22:02:-1°
+    eventi con radiante sopra l'orizzonte: 0/4 (atteso per caso: 2.3)
+  Northern delta-Cancrids (AR 117.9°, Dec +24.4°) su SD: sorge 17:22, culmina 01:17 (68°), tramonta 09:08 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+40° 21:26:+40° 21:30:+41° 22:02:+46°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.6)
+  Andromedids (AR 28.1°, Dec +56.6°) su SD: sorge —, culmina 19:15 (80°), tramonta — UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+67° 21:26:+67° 21:30:+67° 22:02:+62°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 4.0)
+  eta-Corvids (AR 161.0°, Dec -12.3°) su SD: sorge 22:59, culmina 04:09 (31°), tramonta 09:16 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:-16° 21:26:-16° 21:30:-15° 22:02:-10°
+    eventi con radiante sopra l'orizzonte: 0/4 (atteso per caso: 1.7)
+  omicron-Eridanids (AR 78.3°, Dec -6.3°) su SD: sorge 17:03, culmina 22:35 (38°), tramonta 04:12 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+35° 21:26:+35° 21:30:+36° 22:02:+37°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 1.9)
+  Northern Taurids (AR 88.0°, Dec +29.9°) su SD: sorge 14:49, culmina 23:14 (74°), tramonta 07:44 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+63° 21:26:+63° 21:30:+64° 22:02:+69°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.8)
+  Southern Taurids (AR 83.2°, Dec +20.0°) su SD: sorge 15:27, culmina 22:54 (64°), tramonta 06:27 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+58° 21:26:+58° 21:30:+59° 22:02:+62°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.5)
+  Antielio (ANT, ex Piscidi) (AR 85.2°, Dec +23.4°) su SD: sorge 15:17, culmina 23:02 (67°), tramonta 06:52 UT
+    altezza del radiante su SD agli eventi sincroni: 21:25:+60° 21:26:+60° 21:30:+61° 22:02:+64°
+    eventi con radiante sopra l'orizzonte: 4/4 (atteso per caso: 2.6)
+
+══ 15. RADIANTE SOPRA OGNI STAZIONE vs SCARTO DALLA RETE (esplorativo) ══
+  (valori esplorativi, non verifiche: correlazione fra stazioni ora per ora; + = scarta di più dove il radiante è più alto)
+  Sole (controllo): correlazione media -0.20 su 16 ore; ore con correlazione > 0.5: 2
+  Longitudine (controllo): correlazione media +0.29 su 16 ore; ore con correlazione > 0.5: 1
+  Latitudine (controllo): correlazione media +0.30 su 16 ore; ore con correlazione > 0.5: 2
+  Southern Taurids [variante 2022-11 λ265]: correlazione media +0.05 su 9 ore (radiante sopra l'orizzonte in 15 ore); ore con correlazione > 0.5: 1
+  Comae Berenicids [variante 2009-mm λ264]: correlazione media +0.10 su 8 ore (radiante sopra l'orizzonte in 16 ore); ore con correlazione > 0.5: 1
+  December chi-Virginids: correlazione media -0.44 su 4 ore (radiante sopra l'orizzonte in 12 ore); ore con correlazione > 0.5: 0
+  Geminids: correlazione media +0.35 su 12 ore (radiante sopra l'orizzonte in 20 ore); ore con correlazione > 0.5: 5
+  eta-Hydrids: correlazione media +0.01 su 5 ore (radiante sopra l'orizzonte in 13 ore); ore con correlazione > 0.5: 1
+  Ursids: correlazione media +0.32 su 16 ore (radiante sopra l'orizzonte in 24 ore); ore con correlazione > 0.5: 2
+  Comae Berenicids: correlazione media +0.29 su 12 ore (radiante sopra l'orizzonte in 20 ore); ore con correlazione > 0.5: 3
+  December Monocerotids: correlazione media +0.08 su 7 ore (radiante sopra l'orizzonte in 14 ore); ore con correlazione > 0.5: 0
+  December rho-Virginids: correlazione media -0.08 su 7 ore (radiante sopra l'orizzonte in 15 ore); ore con correlazione > 0.5: 0
+  sigma-Hydrids: correlazione media +0.08 su 6 ore (radiante sopra l'orizzonte in 14 ore); ore con correlazione > 0.5: 1
+  omega-Serpentids: correlazione media -0.32 su 7 ore (radiante sopra l'orizzonte in 13 ore); ore con correlazione > 0.5: 0
+  December alpha-Draconids: correlazione media +0.21 su 16 ore (radiante sopra l'orizzonte in 24 ore); ore con correlazione > 0.5: 3
+  sigma-Serpentids: correlazione media -0.32 su 7 ore (radiante sopra l'orizzonte in 13 ore); ore con correlazione > 0.5: 0
+  December sigma-Virginids: correlazione media -0.14 su 7 ore (radiante sopra l'orizzonte in 15 ore); ore con correlazione > 0.5: 0
+  alpha-Hydrids: correlazione media +0.04 su 6 ore (radiante sopra l'orizzonte in 13 ore); ore con correlazione > 0.5: 0
+  psi-Ursae Majorids: correlazione media +0.24 su 13 ore (radiante sopra l'orizzonte in 21 ore); ore con correlazione > 0.5: 3
+  December phi-Cassiopeiids: correlazione media +0.24 su 16 ore (radiante sopra l'orizzonte in 24 ore); ore con correlazione > 0.5: 1
+  December kappa-Draconids: correlazione media +0.29 su 16 ore (radiante sopra l'orizzonte in 24 ore); ore con correlazione > 0.5: 3
+  Southern delta-Cancrids: correlazione media +0.14 su 8 ore (radiante sopra l'orizzonte in 16 ore); ore con correlazione > 0.5: 0
+  Southern chi-Orionids: correlazione media +0.15 su 9 ore (radiante sopra l'orizzonte in 16 ore); ore con correlazione > 0.5: 1
+  January Leonids: correlazione media +0.32 su 10 ore (radiante sopra l'orizzonte in 18 ore); ore con correlazione > 0.5: 4
+  Quadrantids: correlazione media +0.23 su 16 ore (radiante sopra l'orizzonte in 24 ore); ore con correlazione > 0.5: 3
+  November Orionids: correlazione media +0.17 su 8 ore (radiante sopra l'orizzonte in 16 ore); ore con correlazione > 0.5: 0
+  alpha-Canis Majorids: correlazione media -0.06 su 5 ore (radiante sopra l'orizzonte in 11 ore); ore con correlazione > 0.5: 0
+  Leonids: correlazione media +0.02 su 7 ore (radiante sopra l'orizzonte in 15 ore); ore con correlazione > 0.5: 0
+  Northern delta-Cancrids: correlazione media +0.29 su 10 ore (radiante sopra l'orizzonte in 18 ore); ore con correlazione > 0.5: 4
+  Andromedids: correlazione media +0.29 su 16 ore (radiante sopra l'orizzonte in 24 ore); ore con correlazione > 0.5: 4
+  eta-Corvids: correlazione media -0.13 su 3 ore (radiante sopra l'orizzonte in 11 ore); ore con correlazione > 0.5: 0
+  omicron-Eridanids: correlazione media -0.06 su 8 ore (radiante sopra l'orizzonte in 12 ore); ore con correlazione > 0.5: 0
+  Northern Taurids: correlazione media +0.19 su 10 ore (radiante sopra l'orizzonte in 18 ore); ore con correlazione > 0.5: 2
+  Southern Taurids: correlazione media +0.06 su 9 ore (radiante sopra l'orizzonte in 16 ore); ore con correlazione > 0.5: 1
+  Antielio (ANT, ex Piscidi): correlazione media +0.14 su 10 ore (radiante sopra l'orizzonte in 17 ore); ore con correlazione > 0.5: 2
+
+══ 12. EVENTI "ORFANI" (sincroni, senza discontinuità a L1 entro 15 min) ══
+  21:25X(7) NGK+6.3 21:26Y(6) NGK+3.3 21:30Y(5) NGK+2.4 22:02Y(7) NGK-3.4
+  (se i file NOAA mancano o non coprono l'orario, tutti risultano orfani: controllare la sezione 7)
+
+══ 13. RICORRENZE CON I GIORNI PRECEDENTI (SKY_EVENTI.csv, tolleranza ±3 min) ══
+  stesso orario UT: 0 coincidenze (attese per caso ≈0.7)
+  deriva siderale: 3 coincidenze (attese per caso ≈0.7): 21:25X↔12-11 21:51 21:26Y↔12-11 21:47 21:30Y↔12-15 21:40
+  deriva lunare: 1 coincidenze (attese per caso ≈0.7): 21:25X↔12-09 14:43
+  culminazione Southern Taurids [variante 2022-11 λ265]: 0 coincidenze (attese per caso ≈0.7)
+  culminazione Comae Berenicids [variante 2009-mm λ264]: 1 coincidenze (attese per caso ≈0.7): 22:02Y↔12-11 22:12 (-424 min)
+  culminazione December chi-Virginids: 1 coincidenze (attese per caso ≈0.7): 22:02Y↔12-11 22:12 (-494 min)
+  culminazione Geminids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione eta-Hydrids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione Ursids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione Comae Berenicids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione December Monocerotids: 1 coincidenze (attese per caso ≈0.7): 22:02Y↔12-11 22:12 (-144 min)
+  culminazione December rho-Virginids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione sigma-Hydrids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione omega-Serpentids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione December alpha-Draconids: 1 coincidenze (attese per caso ≈0.7): 22:02Y↔12-11 22:12 (-584 min)
+  culminazione sigma-Serpentids: 1 coincidenze (attese per caso ≈0.7): 22:02Y↔12-11 22:12 (-666 min)
+  culminazione December sigma-Virginids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione alpha-Hydrids: 1 coincidenze (attese per caso ≈0.7): 22:02Y↔12-11 22:12 (-181 min)
+  culminazione psi-Ursae Majorids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione December phi-Cassiopeiids: 1 coincidenze (attese per caso ≈0.7): 21:30Y↔12-15 21:40 (+195 min)
+  culminazione December kappa-Draconids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione Southern delta-Cancrids: 2 coincidenze (attese per caso ≈0.3): 21:26Y↔12-15 21:40 (-151 min) 21:30Y↔12-15 21:40 (-147 min)
+  culminazione Southern chi-Orionids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione January Leonids: 1 coincidenze (attese per caso ≈0.3): 21:30Y↔12-15 21:40 (-301 min)
+  culminazione Quadrantids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione November Orionids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione alpha-Canis Majorids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione Leonids: 1 coincidenze (attese per caso ≈0.7): 22:02Y↔12-11 22:12 (-413 min)
+  culminazione Northern delta-Cancrids: 1 coincidenze (attese per caso ≈0.3): 21:30Y↔12-15 21:40 (-227 min)
+  culminazione Andromedids: 4 coincidenze (attese per caso ≈0.7): 21:25X↔12-11 21:43 (+130 min) 21:26Y↔12-11 21:47 (+131 min) 21:30Y↔12-11 21:47 (+135 min) 21:30Y↔12-15 21:40 (+135 min)
+  culminazione eta-Corvids: 1 coincidenze (attese per caso ≈0.5): 22:02Y↔12-11 22:12 (-367 min)
+  culminazione omicron-Eridanids: 1 coincidenze (attese per caso ≈0.7): 22:02Y↔12-11 22:12 (-33 min)
+  culminazione Northern Taurids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione Southern Taurids: 0 coincidenze (attese per caso ≈0.7)
+  culminazione Antielio (ANT, ex Piscidi): 0 coincidenze (attese per caso ≈0.4)
+
+══ 16. SOLE, NODI E PERCORSI (D2 + D7) ══
+  Pianeti/Luna sul nodo di uno sciame attivo (≤2°): Giove@Leonids 1.9°
+  Brillamenti del giorno: 3 (M/X: 0)
+  Classe massima: B4.4
+  CME del giorno: 0
+  Arrivo di flusso veloce (buco coronale) a Terra: no
+  Percorsi degli eventi sincroni: diretto 4, attraverso il Sole 0, standard 0, non valutabile 0
+  "diretto" = nessuna variazione a L1 vicina; "attraverso il Sole" = variazione a L1 vicina + eruzione 1–4 giorni prima in giorno con nodo; "standard" = variazione a L1 vicina senza quel legame. Vicina non vuol dire causa: è un confronto, come i radianti.
+
+══ 14. CONFRONTO CON I GIORNI PRECEDENTI (SKY_REGISTRO.csv) ══
+  Segno fascia 22 UT (ultimi giorni → oggi): + + − − − + + + − − −
+  Alternanza rispetto a ieri: NO
+  THY_Zmean: 43869.9 → 43871.5 → 43869.4 → 43872.8 → 43870.5 → OGGI 43870.8
+  Yamp_max: 68.1 → 32.1 → 18.5 → 62.1 → 30.7 → OGGI 48.9
+  night_std_med: 6.71 → 2.47 → 1.63 → 2.03 → 1.69 → OGGI nan
+  sync_1min: 7 → 11 → 10 → 11 → 10 → OGGI 4
+  IZN_Zlead_h: -2.6 → -0.2 → 12.3 → 0.0 → -0.7 → OGGI -1.0
