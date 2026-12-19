@@ -2146,3 +2146,47 @@ day,t,evento,corpo,momento,g,scarto
 2026-12-17,21:30,Y(5) NGK+2.4,Urano,culmina,21:25,5.0
 2026-12-17,21:54,massimo Y,☄ Comae Berenicids [variante 2009-mm λ264],sorge,21:44,10.0
 2026-12-17,22:02,Y(7) NGK-3.4,☄ Leonids,sorge,22:08,-6.0
+2026-12-18,07:00,Y(7) BEL+2.2,Sole,sorge,06:53,7.0
+2026-12-18,07:00,Y(7) BEL+2.2,☄ December Monocerotids,tramonta,06:54,6.0
+2026-12-18,07:00,Y(7) BEL+2.2,☄ December sigma-Virginids,culmina,06:56,4.0
+2026-12-18,07:00,Y(7) BEL+2.2,☄ December kappa-Draconids,culmina,06:51,9.0
+2026-12-18,07:00,Y(7) BEL+2.2,☄ Southern chi-Orionids,tramonta,06:54,6.0
+2026-12-18,07:00,Y(7) BEL+2.2,"☄ Antielio (ANT, ex Piscidi)",tramonta,06:53,7.0
+2026-12-18,07:01,X(7) BEL-1.8,Sole,sorge,06:53,8.0
+2026-12-18,07:01,X(7) BEL-1.8,☄ December Monocerotids,tramonta,06:54,7.0
+2026-12-18,07:01,X(7) BEL-1.8,☄ December sigma-Virginids,culmina,06:56,5.0
+2026-12-18,07:01,X(7) BEL-1.8,☄ December kappa-Draconids,culmina,06:51,10.0
+2026-12-18,07:01,X(7) BEL-1.8,☄ Southern chi-Orionids,tramonta,06:54,7.0
+2026-12-18,07:01,X(7) BEL-1.8,"☄ Antielio (ANT, ex Piscidi)",tramonta,06:53,8.0
+2026-12-18,07:21,Y(7) NGK-1.6,☄ Ursids,culmina,07:13,8.0
+2026-12-18,07:21,Y(7) NGK-1.6,☄ Southern delta-Cancrids,tramonta,07:24,-3.0
+2026-12-18,07:21,Y(7) NGK-1.6,☄ November Orionids,tramonta,07:24,-3.0
+2026-12-18,07:21,Y(7) NGK-1.6,☄ Andromedids,passaggio inferiore,07:13,8.0
+2026-12-18,10:59,minimo Y,Sole,culmina,11:05,-6.0
+2026-12-18,10:59,minimo Y,☄ Southern Taurids [variante 2022-11 λ265],passaggio inferiore,10:56,3.0
+2026-12-18,10:59,minimo Y,☄ Southern Taurids,passaggio inferiore,10:56,3.0
+2026-12-18,10:59,minimo Y,"☄ Antielio (ANT, ex Piscidi)",passaggio inferiore,11:05,-6.0
+2026-12-18,15:59,Y(5) BEL+1.5,Marte,passaggio inferiore,15:56,3.0
+2026-12-18,15:59,Y(5) BEL+1.5,☄ Southern Taurids [variante 2022-11 λ265],sorge,15:51,8.0
+2026-12-18,15:59,Y(5) BEL+1.5,☄ Comae Berenicids,passaggio inferiore,15:59,0.0
+2026-12-18,15:59,Y(5) BEL+1.5,☄ Southern chi-Orionids,sorge,16:08,-9.0
+2026-12-18,15:59,Y(5) BEL+1.5,☄ eta-Corvids,passaggio inferiore,16:07,-8.0
+2026-12-18,17:03,X(6) LON+1.0,☄ Comae Berenicids [variante 2009-mm λ264],passaggio inferiore,17:03,0.0
+2026-12-18,17:03,X(6) LON+1.0,☄ omicron-Eridanids,sorge,17:02,1.0
+2026-12-18,20:08,X(5) LON+1.3,Nodo Nord,tramonta,20:09,-1.0
+2026-12-18,20:08,X(5) LON+1.3,☄ sigma-Hydrids,sorge,20:15,-7.0
+2026-12-18,20:08,X(5) LON+1.3,☄ alpha-Canis Majorids,sorge,20:06,2.0
+2026-12-18,20:10,Y(6) BEL+1.9,Nodo Nord,tramonta,20:09,1.0
+2026-12-18,20:10,Y(6) BEL+1.9,☄ sigma-Hydrids,sorge,20:15,-5.0
+2026-12-18,20:10,Y(6) BEL+1.9,☄ alpha-Canis Majorids,sorge,20:06,4.0
+2026-12-18,20:29,X(6) BEL+2.2,Giove,sorge,20:22,7.0
+2026-12-18,20:29,X(6) BEL+2.2,☄ psi-Ursae Majorids,sorge,20:27,2.0
+2026-12-18,20:29,Y(5) NGK+1.5,Giove,sorge,20:22,7.0
+2026-12-18,20:29,Y(5) NGK+1.5,☄ psi-Ursae Majorids,sorge,20:27,2.0
+2026-12-18,20:34,Y(5) BEL+1.4,☄ eta-Hydrids,sorge,20:40,-6.0
+2026-12-18,20:34,Y(5) BEL+1.4,☄ psi-Ursae Majorids,sorge,20:27,7.0
+2026-12-18,20:34,massimo Y,☄ eta-Hydrids,sorge,20:40,-6.0
+2026-12-18,20:34,massimo Y,☄ psi-Ursae Majorids,sorge,20:27,7.0
+2026-12-18,23:21,X(5) LON+1.0,Nettuno,tramonta,23:27,-6.0
+2026-12-18,23:21,X(5) LON+1.0,☄ Southern chi-Orionids,culmina,23:29,-8.0
+2026-12-18,23:21,X(5) LON+1.0,☄ Northern Taurids,culmina,23:14,7.0
