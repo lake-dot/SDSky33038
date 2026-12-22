@@ -1,0 +1,165 @@
+══════════════════════════════════════════════════════════════════════
+SKY — RIEPILOGO GIORNATA
+Giornata: 2026-12-21 (UTC) — estrazione 2026-12-22 11:57 UT
+Fonte: INTERMAGNET GIN — cadenza 1 minuto — attesi 1440 record/stazione
+══════════════════════════════════════════════════════════════════════
+
+──────────────────────────────────────────────────────────────────────
+EFFEMERIDI DELLA GIORNATA
+lunedì 21 dicembre 2026 — riferimento 2026-12-21 12:00 UT
+Posizioni geocentriche in longitudine eclittica — matematica pura (±0.3°)
+──────────────────────────────────────────────────────────────────────
+
+☉ Sole: 269.62° Sagittario
+☽ Luna: 53.55° — gibbosa crescente (elong. 143.9°, illum. 90%)
+
+🪐 POSIZIONI:
+  ☉ Sole          269.62°  Sagittario   29.62°
+  ☽ Luna           53.55°  Toro         23.55°
+  ☿ Mercurio      263.32°  Sagittario   23.32°
+  ♀ Venere        223.47°  Scorpione    13.47°
+  ♂ Marte         158.09°  Vergine       8.09°
+  ♃ Giove         146.94°  Leone        26.94° ℞
+  ♄ Saturno         8.10°  Ariete        8.10° ℞?
+  ♅ Urano          62.64°  Gemelli       2.64° ℞
+  ♆ Nettuno         1.62°  Ariete        1.62° ℞?
+  ☊ Nodo Nord     324.72°  Acquario     24.72°
+
+℞ RETROGRADI: ♃ Giove, ♅ Urano
+
+☄️ SCIAMI ATTIVI (catalogo IAU 2026, λ☉ alla data):
+☄️ Ursids  λ=128°  AR=218° Dec=+76°  V=33.2 km/s  Δpicco=1.3°  picco λ☉=270.9°
+☄️ Comae Berenicids  λ=154°  AR=164° Dec=+29°  V=63.2 km/s  Δpicco=2.1°  picco λ☉=271.7°  (1 soluz. discordanti separate)
+☄️ Southern Taurids [variante 2022-11 λ265]  λ=83°  AR=83° Dec=+15°  V=20.6 km/s  Δpicco=4.1°  picco λ☉=265.5°  (soluzione separata: picco o radiante diversi dal consenso)
+☄️ omega-Serpentids  λ=240°  AR=241° Dec=-1°  V=38.9 km/s  Δpicco=4.7°  picco λ☉=274.3°
+☄️ Comae Berenicids [variante 2009-mm λ264]  λ=168°  AR=174° Dec=+18°  V=66.77 km/s  Δpicco=5.2°  picco λ☉=264.4°  (soluzione separata: picco o radiante diversi dal consenso)
+☄️ sigma-Serpentids  λ=241°  AR=242° Dec=-0°  V=42.67 km/s  Δpicco=5.8°  picco λ☉=275.4°
+☄️ December sigma-Virginids  λ=208°  AR=211° Dec=+4°  V=66.2 km/s  Δpicco=5.9°  picco λ☉=275.5°
+☄️ December chi-Virginids  λ=195°  AR=191° Dec=-10°  V=68.5 km/s  Δpicco=6.4°  picco λ☉=263.2°
+☄️ Geminids  λ=110°  AR=113° Dec=+32°  V=34.5 km/s  Δpicco=7.6°  picco λ☉=262.0°
+☄️ alpha-Hydrids  λ=127°  AR=122° Dec=-9°  V=43.6 km/s  Δpicco=7.9°  picco λ☉=277.5°
+☄️ eta-Hydrids  λ=138°  AR=136° Dec=+2°  V=62.4 km/s  Δpicco=8.6°  picco λ☉=261.0°
+☄️ December Monocerotids  λ=101°  AR=101° Dec=+8°  V=41.4 km/s  Δpicco=10.6°  picco λ☉=259.0°
+☄️ Southern delta-Cancrids  λ=112°  AR=112° Dec=+17°  V=26.43 km/s  Δpicco=11.7°  picco λ☉=281.3°  (fuori finestra -1°)
+☄️ December rho-Virginids  λ=183°  AR=189° Dec=+13°  V=68.3 km/s  Δpicco=12.1°  picco λ☉=257.5°
+☄️ sigma-Hydrids  λ=128°  AR=126° Dec=+2°  V=58.9 km/s  Δpicco=12.6°  picco λ☉=257.0°
+☄️ January Leonids  λ=143°  AR=148° Dec=+24°  V=52.7 km/s  Δpicco=12.8°  picco λ☉=282.4°  (fuori finestra -1°)
+☄️ December alpha-Draconids  λ=169°  AR=210° Dec=+58°  V=41.2 km/s  Δpicco=13.2°  picco λ☉=256.4°
+☄️ Quadrantids  λ=200°  AR=230° Dec=+50°  V=40.7 km/s  Δpicco=13.9°  picco λ☉=283.5°
+☄️ psi-Ursae Majorids  λ=152°  AR=170° Dec=+43°  V=61.7 km/s  Δpicco=16.5°  picco λ☉=253.1°
+☄️ December kappa-Draconids  λ=136°  AR=187° Dec=+70°  V=43.5 km/s  Δpicco=18.0°  picco λ☉=251.6°  (fuori finestra +8°; radiante fermo al bordo della finestra misurata)
+☄️ Southern chi-Orionids  λ=79°  AR=78° Dec=+18°  V=24.6 km/s  Δpicco=19.9°  picco λ☉=249.7°
+☄️ November Orionids  λ=91°  AR=91° Dec=+15°  V=42.7 km/s  Δpicco=22.2°  picco λ☉=247.4°
+☄️ alpha-Canis Majorids  λ=101°  AR=98° Dec=-19°  V=43.3 km/s  Δpicco=26.5°  picco λ☉=243.1°  (fuori finestra +4°)
+☄️ theta-Coronae Borealids  λ=219°  AR=234° Dec=+34°  V=37.7 km/s  Δpicco=26.8°  picco λ☉=296.4°  (fuori finestra -10°; radiante fermo al bordo della finestra misurata)
+☄️ lambda-Bootids  λ=198°  AR=222° Dec=+42°  V=41.75 km/s  Δpicco=26.8°  picco λ☉=296.4°  (fuori finestra -10°; radiante fermo al bordo della finestra misurata)
+☄️ Northern delta-Cancrids  λ=129°  AR=131° Dec=+18°  V=27.2 km/s  Δpicco=29.8°  picco λ☉=299.4°  (fuori finestra -1°)
+☄️ eta-Corvids  λ=197°  AR=190° Dec=-18°  V=68.1 km/s  Δpicco=31.3°  picco λ☉=300.9°
+☄️ Leonids  λ=149°  AR=154° Dec=+21°  V=70.26 km/s  Δpicco=32.9°  picco λ☉=236.7°
+    → ♃ Giove Δ=1.95°
+☄️ omicron-Eridanids  λ=54°  AR=56° Dec=-2°  V=27.8 km/s  Δpicco=41.1°  picco λ☉=228.5°
+    → ☽ Luna Δ=0.05°
+☄️ Northern Taurids  λ=60°  AR=57° Dec=+22°  V=28.1 km/s  Δpicco=41.9°  picco λ☉=227.7°
+☄️ Southern Taurids  λ=41°  AR=40° Dec=+11°  V=27.8 km/s  Δpicco=62.2°  picco λ☉=207.4°  (1 soluz. discordanti separate)
+☄️ Antielio (ANT, ex Piscidi)  radiante mobile λ=90°  V=30 km/s  (attivo fino al 20 set)
+
+ℹ️ ℞ retrogrado · ℞? stazionario · ! bordo segno · (≈) al bordo soglia · (+-) incertezza elevata
+
+──────────────────────────────────────────────────────────────────────
+DATI STAZIONI
+──────────────────────────────────────────────────────────────────────
+
+WIC — Conrad, Austria (220km)
+  record 1440/1440 (100%) — id wic/best-avail
+  X: 20999.5 … 21029.0  (Δ29.5)
+  Y: 1897.0 … 1931.3  (Δ34.3)
+  Z: 44288.7 … 44300.8  (Δ12.1)  mean=44296.8
+  F: 49053.2 … 49072.8  (Δ19.6)
+
+LON — Lonjsko Polje, Croatia (290km)
+  record 1440/1440 (100%) — id lon/best-avail
+  X: 22366.2 … 22395.5  (Δ29.3)
+  Y: 2049.1 … 2081.5  (Δ32.4)
+  Z: 42836.7 … 42850.3  (Δ13.6)  mean=42845.7
+  F: non pubblicata
+
+THY — Tihany, Hungary (370km)
+  record 1440/1440 (100%) — id thy/best-avail
+  X: 21506.5 … 21536.7  (Δ30.2)
+  Y: 2031.3 … 2064.9  (Δ33.6)
+  Z: 43859.7 … 43872.2  (Δ12.5)  mean=43867.9
+  F: non pubblicata
+
+CLF — Chambon-la-Forêt, France (~830km)
+  NESSUN DATO DISPONIBILE per questa giornata
+
+BFO — Black Forest, Germania (~430km)
+  record 1440/1440 (100%) — id bfo/best-avail
+  X: 21002.8 … 21030.3  (Δ27.4)
+  Y: 1284.7 … 1321.1  (Δ36.4)
+  Z: 43843.0 … 43857.7  (Δ14.7)  mean=43851.8
+  F: 48631.8 … 48652.1  (Δ20.2)
+
+NGK — Niemegk, Germania (~660km)
+  record 1440/1440 (100%) — id ngk/best-avail
+  X: 18837.0 … 18869.8  (Δ32.8)
+  Y: 1612.7 … 1654.5  (Δ41.8)
+  Z: 46148.8 … 46162.4  (Δ13.6)  mean=46156.3
+  F: 49875.1 … 49891.1  (Δ15.9)
+
+BEL — Belsk, Polonia (~850km)
+  record 1440/1440 (100%) — id bel/best-avail
+  X: 18865.5 … 18899.2  (Δ33.7)
+  Y: 2385.8 … 2422.2  (Δ36.3)
+  Z: 47147.6 … 47163.5  (Δ15.9)  mean=47155.8
+  F: 50840.7 … 50864.8  (Δ24.1)
+
+IZN — Iznik, Turchia (~1500km)
+  record 1440/1440 (100%) — id izn/best-avail
+  X: 25101.7 … 25132.5  (Δ30.9)
+  Y: 2614.4 … 2641.4  (Δ27.0)
+  Z: 40882.2 … 40893.1  (Δ10.9)  mean=40890.3
+  F: 48046.3 … 48067.7  (Δ21.4)
+
+DUR — Duronia, Italia (~520km)
+  NESSUN DATO DISPONIBILE per questa giornata
+
+ABK — Abisko, Svezia (aurorale ~68°N)
+  record 1440/1440 (100%) — id abk/best-avail
+  X: 10991.0 … 11287.9  (Δ296.9)
+  Y: 2010.3 … 2219.1  (Δ208.8)
+  Z: 52265.6 … 52544.7  (Δ279.1)  mean=52492.5
+  F: 53467.1 … 53763.4  (Δ296.3)
+
+TRO — Tromsø, Norvegia (aurorale ~70°N)
+  NESSUN DATO DISPONIBILE per questa giornata
+
+KAK — Kakioka, Giappone
+  record 1440/1440 (100%) — id kak/best-avail
+  X: 29845.8 … 29884.6  (Δ38.7)
+  Y: -4204.3 … -4179.9  (Δ24.5)
+  Z: 36011.7 … 36035.6  (Δ23.9)  mean=36028.4
+  F: 46967.4 … 46994.7  (Δ27.3)
+
+FRD — Fredericksburg, USA
+  record 1440/1440 (100%) — id frd/best-avail
+  X: 21402.2 … 21426.4  (Δ24.3)
+  Y: -3984.7 … -3957.2  (Δ27.5)
+  Z: 45014.2 … 45027.3  (Δ13.0)  mean=45024.2
+  F: 50002.9 … 50018.6  (Δ15.7)
+
+OTT — Ottawa, Canada
+  record 360/1440 (25%) — id ott/best-avail
+  X: 18349.7 … 18365.7  (Δ16.0)
+  Y: -4212.1 … -4193.3  (Δ18.8)
+  Z: 49943.7 … 49952.4  (Δ8.7)  mean=49947.9
+  F: 53376.1 … 53389.2  (Δ13.1)
+
+BRD — Brandon, Canada
+  record 360/1440 (25%) — id brd/best-avail
+  X: 15453.8 … 15471.9  (Δ18.1)
+  Y: 1254.0 … 1272.1  (Δ18.2)
+  Z: 53723.2 … 53734.2  (Δ11.0)  mean=53727.1
+  F: 55934.8 … 55943.2  (Δ8.4)
+
+In questa cartella: un TXT per stazione (1 min) + INCROCIO (timeline comune)
